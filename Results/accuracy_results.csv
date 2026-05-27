@@ -1,0 +1,4 @@
+Model,Accuracy
+Speech-only CNN,100.0
+Text-only DistilBERT,15.83
+Multimodal Fusion,100.0

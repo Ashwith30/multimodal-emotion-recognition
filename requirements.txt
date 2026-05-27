@@ -1,0 +1,15 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+librosa
+soundfile
+torch
+torchaudio
+transformers
+datasets
+tqdm
+seaborn
+umap-learn
+jupyter
+streamlit
